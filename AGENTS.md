@@ -3,6 +3,7 @@
 ### Issue tracker
 
 GitHub Issues in `aadielpr/bk` are the source of truth for published specs and tickets. Use `.scratch/<feature-slug>/` only for drafts and supporting artifacts. See `docs/agents/issue-tracker.md`.
+If you need to interact with github, i installed "gh" cli.
 
 ### Triage labels
 
